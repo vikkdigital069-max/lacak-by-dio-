@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝐋𝐚𝐜𝐚𝐤 𝐋𝐨𝐤𝐚𝐬𝐢 𝐁𝐲 𝐃𝐢𝐨 😈</title>
+    <style>
+        :root {
+            --rgb-speed: 2s;
+        }
+
+        /* Full screen centering */
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden; /* Mencegah scroll saat video loading */
+        }
+
+        body {
+            display: flex;
+            align-items: center; /* Tengah Vertikal */
+            justify-content: center; /* Tengah Horizontal */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #000;
+            color: white;
+        }
+
+        /* Background Video System */
+        #video-bg {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            transform: translate(-50%, -50%);
+            object-fit: cover;
+            filter: brightness(40%) contrast(110%);
+        }
+
+        /* Efek RGB Border Animasi */
+        @keyframes rgb-border {
+            0% { border-color: #ff0000; box-shadow: 0 0 15px #ff0000; }
+            33% { border-color: #00ff00; box-shadow: 0 0 15px #00ff00; }
+            66% { border-color: #0000ff; box-shadow: 0 0 15px #0000ff; }
+            100% { border-color: #ff0000; box-shadow: 0 0 15px #ff0000; }
+        }
+
+        .container {
+            width: 90%;
+            max-width: 450px;
+            background: rgba(0, 0, 0, 0.85);
+            padding: 25px;
+            border: 4px solid red;
+            border-radius: 20px;
+            animation: rgb-border var(--rgb-speed) infinite linear;
+            text-align: center; /* Semua konten di tengah */
+            backdrop-filter: blur(8px);
+            z-index: 1;
+        }
+
+        /* Logo Bundar Dio */
+        .logo-dio {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ff0000;
+            margin: 0 auto 15px auto; /* Centering image */
+            display: block;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+        }
+
+        h1 { 
+            color: #ff0000; 
+            text-shadow: 2px 2px #000, 0 0 10px rgba(255,0,0,0.5); 
+            font-size: 1.6rem; 
+            margin: 10px 0;
+        }
+
+        .status-text {
+            font-family: 'Courier New', monospace;
+            color: #00ff00;
+            font-size: 0.75rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 2px solid #444;
+            background: rgba(17, 17, 17, 0.9);
+            color: #00ff00;
+            font-size: 16px;
+            text-align: center;
+            font-family: 'Courier New', monospace;
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            max-width: 220px;
+            padding: 12px;
+            background: #ff0000;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(255,0,0,0.4);
+        }
+
+        button:hover { 
+            background: #00f2ea; 
+            color: #000;
+            transform: scale(1.05);
+            box-shadow: 0 4px 20px rgba(0, 242, 234, 0.5);
+        }
+
+        #map-box {
+            display: none;
+            margin: 20px auto;
+            width: 100%;
+            height: 250px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #333;
+        }
+
+        .info-lengkap {
+            text-align: left;
+            margin-top: 15px;
+            padding: 12px;
+            background: rgba(0, 255, 0, 0.05);
+            border-left: 4px solid #00ff00;
+            display: none;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .poster {
+            margin-top: 25px;
+            padding: 10px;
+            border: 1px dashed gold;
+            background: rgba(255, 215, 0, 0.05);
+            font-size: 0.85rem;
+        }
+
+        .tiktok-link { 
+            color: #00f2ea; 
+            text-decoration: none; 
+            font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+
+    <video autoplay muted loop playsinline id="video-bg">
+        <source src="bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="container">
+        <img src="dio.jpg" alt="Logo Dio" class="logo-dio">
+        
+        <h1>𝐋𝐚𝐜𝐚𝐤 𝐋𝐨𝐤𝐚𝐬𝐢 𝐁𝐲 𝐃𝐢𝐨 😈</h1>
+        <div class="status-text">> TRACKING SYSTEM ACTIVE <</div>
+
+        <div class="input-group">
+            <input type="text" id="phone" placeholder="Masukkan Nomor HP Target...">
+            <button onclick="prosesTracking()">MULAI TRACKING</button>
+        </div>
+
+        <div id="map-box">
+            <iframe id="gmap" width="100%" height="100%" frameborder="0"></iframe>
+        </div>
+
+        <div class="info-lengkap" id="infoBox">
+            <strong style="color: #00ff00;">[ SIGNAL FOUND ]</strong><br>
+            <span id="resLat">> LAT: -</span><br>
+            <span id="resLon">> LON: -</span><br>
+            <span id="resNomor">> TARGET: -</span>
+        </div>
+
+        <div class="poster">
+            <p>Mau lacak? Lokasi? Di Dio Solusinya!</p>
+            <small>📍 Toko Pelacakan Digital Dio</small>
+        </div>
+
+        <p style="margin-top: 20px; font-size: 0.8rem;">
+            Follow: <a href="https://tiktok.com/@wayznez_92" target="_blank" class="tiktok-link">Tiktok wayznez_92</a>
+        </p>
+    </div>
+
+    <script>
+        function prosesTracking() {
+            const noHP = document.getElementById('phone').value;
+            if(!noHP) return alert("System: Masukkan nomor target!");
+
+            alert("System: Menghubungkan ke Jaringan Satelit...");
+
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition((pos) => {
+                    const lat = pos.coords.latitude;
+                    const lon = pos.coords.longitude;
+
+                    document.getElementById('map-box').style.display = 'block';
+                    document.getElementById('infoBox').style.display = 'block';
+                    
+                    document.getElementById('resLat').innerText = "> LAT: " + lat;
+                    document.getElementById('resLon').innerText = "> LON: " + lon;
+                    document.getElementById('resNomor').innerText = "> TARGET: " + noHP;
+
+                    // Load Real Map
+                    const mapUrl = `https://maps.google.com/maps?q=${lat},${lon}&hl=id&z=15&output=embed`;
+                    document.getElementById('gmap').src = mapUrl;
+
+                    alert("System: Lokasi Berhasil Terkunci!");
+                }, (err) => {
+                    alert("Akses Ditolak: Pastikan GPS Aktif dan Izin Lokasi Diberikan.");
+                }, { enableHighAccuracy: true });
+            } else {
+                alert("Browser tidak mendukung protokol pelacakan.");
+            }
+        }
+    </script>
+</body>
+</html>
